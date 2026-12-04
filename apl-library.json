@@ -1,0 +1,20 @@
+{
+  "name": "grapheme",
+  "package": "grapheme",
+  "version": "1.0.0",
+  "title": "مكتبة grapheme — مكتبة grapheme للغة APL للغة APL",
+  "description": "مكتبة grapheme للغة APL. كلمات عربية للغة APL تلف حزمة grapheme.",
+  "entry": "grapheme_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "grapheme"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "grapheme"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-grapheme"
+}
